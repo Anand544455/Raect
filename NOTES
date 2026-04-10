@@ -1,0 +1,8 @@
+1.Agar render karne ke bad uske previous element/data sare delete hojayege aur new data rak do
+2.jab bhi render karta hu toh uske previous sare eleemnt/ data delte hojayega aur new render uske andar aajayega
+
+
+
+javascrpt ke andar hi html code likna start kardo
+par ye raact ka part ni hai 
+hum JSX ka use karinge 
